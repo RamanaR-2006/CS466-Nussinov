@@ -8,5 +8,5 @@ This project implements the Nussinov algorithm for RNA secondary structure predi
 
 1. Download or clone the repository.
 2. Open the Nussinov.ipynb notebook.
-3. Make sure Python, Jupyter Notebook and Matplotlib is installed.
+3. Make sure Python, Jupyter Notebook and Matplotlib are installed.
 4. Select "Run All", to run all the cells in order.
