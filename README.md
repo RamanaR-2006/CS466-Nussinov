@@ -24,3 +24,11 @@ python -m pytest tests -q
 ```
 
 All 52 tests should pass (should take about 6 seconds).
+
+# Pruning data
+The code used to remove pseudoknots can be found in `pseudoknot_remover.py`. It can be run with the following command in the repository root:
+
+```
+python pseudknot_remover.py
+```
+For convenience, these files are provided by default
